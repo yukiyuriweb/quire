@@ -1,5 +1,7 @@
 # Quire
 
+> **Archived.** Quire's reader and Quick Look extensions now live in [Lectern](https://github.com/yukiyuriweb/lectern), whose Read mode shows an EPUB's own pages. This repository is kept for reference.
+
 A lightweight, native macOS EPUB reader that just opens a file and shows it.
 
 Apple Books is built around a store and a library. Quire has neither: open an `.epub`, read it, close it.
